@@ -1,13 +1,13 @@
 {
-  "version": "1.1.1",
-  "build": 86,
-  "minBuild": 86,
+  "version": "1.2.0",
+  "build": 87,
+  "minBuild": 87,
   "notes": [
-    "Fix: new players get their player ID, the leaderboard and the online city again",
-    "Settings says why the cloud or the online city is not connected",
+    "Your game is saved in iCloud: delete the app or get a new iPhone and continue where you left off",
+    "A new neighbourhood above Trader Square: the houses of online players",
     "Fixes and small improvements"
   ],
   "ios": "https://apps.apple.com/app/id6830179831",
   "android": "",
-  "built": "2026-11-27"
+  "built": "2026-12-01"
 }
