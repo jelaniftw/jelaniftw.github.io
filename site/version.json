@@ -1,14 +1,14 @@
 {
-  "version": "1.2.1",
-  "build": 88,
-  "minBuild": 88,
+  "version": "1.2.4",
+  "build": 91,
+  "minBuild": 91,
   "notes": [
-    "New Leaderboard app: see the top 100 players",
-    "New chart tools: trend-based fib extension and fixed range volume profile",
-    "Brighter nights in the city",
-    "Fixes and small improvements"
+    "See other players inside buildings, and where everyone is",
+    "Undo for your chart drawings",
+    "Online clans: find, join and invite real players",
+    "Fixes: club, valet job, umbrella and a faster first trade"
   ],
   "ios": "https://apps.apple.com/app/id6830179831",
   "android": "",
-  "built": "2026-12-09"
+  "built": "2026-12-11"
 }
