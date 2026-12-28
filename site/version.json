@@ -1,13 +1,16 @@
 {
-  "version": "1.2.5",
-  "build": 93,
-  "minBuild": 93,
+  "version": "1.2.6",
+  "build": 94,
+  "minBuild": 94,
   "notes": [
-    "Fix: Start over in Settings now really starts a new game (no more iCloud pop-up)",
-    "See other players inside buildings, and where everyone is",
-    "Undo for your chart drawings"
+    "A much more realistic city: new houses, people, animals and interiors",
+    "Faster loading, smoother walking and less memory use",
+    "Reinstalled the game? Your progress now comes back from iCloud",
+    "See yourself steer your open sports car, jet ski and boats",
+    "Season results are fair again, and the richest clan wins its badge",
+    "Lots of fixes in valet, driving, shops, charts and online play"
   ],
   "ios": "https://apps.apple.com/app/id6830179831",
   "android": "",
-  "built": "2026-12-13"
+  "built": "2026-12-26"
 }
